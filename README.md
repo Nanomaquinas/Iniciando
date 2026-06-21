@@ -1,0 +1,2 @@
+# Iniciando
+Tentando aprender javascript 
